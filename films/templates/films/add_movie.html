@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Добавить фильм</title>
+</head>
+<body>
+  <h1>Добавить фильм</h1>
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Сохранить</button>
+  </form>
+  <a href="{% url 'movies_list' %}">К списку фильмов</a>
+</body>
+</html>

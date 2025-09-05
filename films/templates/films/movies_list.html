@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Фильмы</title>
+</head>
+<body>
+  <h1>Фильмы</h1>
+  <a href="{% url 'add_movie' %}">Добавить фильм</a>
+  <ul>
+    {% for movie in movies %}
+      <li>
+        <strong>{{ movie.title }}</strong><br>
+        <em>Описание:</em> {{ movie.description }}<br>
+        <em>Отзыв:</em> {{ movie.review }}
+      </li>
+    {% empty %}
+      <li>Пока записей нет</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c5ed5f72-f25d-442e-b2c3-f28a37c66045" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/movie_project.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/films/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/films/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/films/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/films/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/films/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/films/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/films/templates/films/add_movie.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/films/templates/films/movies_list.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/films/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/films/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/films/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/manage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/movie_project/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/movie_project/asgi.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/movie_project/settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/movie_project/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/movie_project/wsgi.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 6
+}]]></component>
+  <component name="ProjectId" id="32HAgbgAhethzqH3YBP7yhT6H02" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-5a2391486177-d3b881c8e49f-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-233.13763.11" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c5ed5f72-f25d-442e-b2c3-f28a37c66045" name="Changes" comment="" />
+      <created>1757067235789</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1757067235789</updated>
+    </task>
+    <servers />
+  </component>
+</project>
